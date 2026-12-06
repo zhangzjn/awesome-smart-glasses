@@ -116,6 +116,7 @@ We formulate nine coupled design dimensions covering hardware, runtime, percepti
 | 2026-06 | Snap SPECS | [Snap SPECS](https://newsroom.snap.com/introducing-specs-augmented-reality-glasses) |
 | 2026-07 | Halliday G2 | [Halliday G2](https://www.hallidayglobal.com) |
 | 2026-08 | RayNeo iO | [RayNeo iO](https://rayneo.cn/io.html) |
+| 2026-12 | AROTI R1 | [AROTI R1](https://arotiai.com/pages/aroti-r1) |
 
 <details>
 <summary><strong>Figure: Hardware stack and hardware-based capability-axis consolidation. </strong></summary>
@@ -454,6 +455,7 @@ Contributions are welcome. Please open an issue or submit a pull request to add 
 - [Awsome Ego Equipments](https://github.com/EmbodiedAI-Group/awsome-ego-equipments)
 - [Awesome Always-On Personal Intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence)
 - [An Open Smart-Glasses Product and Market Dataset](https://smartglassesatlas.com/en/research/smart-glasses-market-index/)
+- [AROTI R1 Kickstarter price & specs audit (independent)](https://aiglassreview.com/) — published $219 ladder, confirmed vs unpublished hardware; [machine-readable JSON/CSV](https://github.com/zhangwenhao66/aroti-r1-kickstarter-data)
 - [MentraOS](https://github.com/Mentra-Community/MentraOS)
 - [Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI
 ](https://arxiv.org/abs/2608.18671)
